@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sweeping_sorrow",
+  "version": "${version}",
+  "name": "Sweeping Sorrow",
+  "description": "A curved black blade that feeds on grief.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/sweeping_sorrow/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sweepingsorrow.SweepingSorrowMod"],
+    "client": ["com.sweepingsorrow.client.SorrowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
